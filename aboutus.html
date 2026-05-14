@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "primary-fixed-dim": "#4edea3",
+                  "tertiary-container": "#fc7c78",
+                  "on-tertiary-fixed-variant": "#842225",
+                  "surface-container-low": "#eff4ff",
+                  "on-background": "#0b1c30",
+                  "inverse-surface": "#213145",
+                  "secondary-fixed-dim": "#95d3ba",
+                  "secondary-fixed": "#b0f0d6",
+                  "inverse-on-surface": "#eaf1ff",
+                  "on-surface-variant": "#3c4a42",
+                  "tertiary-fixed-dim": "#ffb3af",
+                  "on-primary-fixed-variant": "#005236",
+                  "tertiary": "#a43a3a",
+                  "secondary-container": "#adedd3",
+                  "on-error": "#ffffff",
+                  "on-primary-container": "#00422b",
+                  "surface": "#f8f9ff",
+                  "surface-container-lowest": "#ffffff",
+                  "outline": "#6c7a71",
+                  "primary-container": "#10b981",
+                  "tertiary-fixed": "#ffdad7",
+                  "outline-variant": "#bbcabf",
+                  "surface-container": "#e5eeff",
+                  "surface-dim": "#cbdbf5",
+                  "on-secondary": "#ffffff",
+                  "surface-container-highest": "#d3e4fe",
+                  "background": "#f8f9ff",
+                  "primary": "#006c49",
+                  "on-secondary-fixed-variant": "#0b513d",
+                  "on-tertiary-fixed": "#410005",
+                  "on-secondary-fixed": "#002117",
+                  "on-error-container": "#93000a",
+                  "on-surface": "#0b1c30",
+                  "inverse-primary": "#4edea3",
+                  "on-tertiary-container": "#711419",
+                  "error-container": "#ffdad6",
+                  "on-secondary-container": "#306d58",
+                  "secondary": "#2b6954",
+                  "surface-tint": "#006c49",
+                  "primary-fixed": "#6ffbbe",
+                  "on-primary-fixed": "#002113",
+                  "surface-bright": "#f8f9ff",
+                  "surface-variant": "#d3e4fe",
+                  "on-primary": "#ffffff",
+                  "surface-container-high": "#dce9ff",
+                  "on-tertiary": "#ffffff",
+                  "error": "#ba1a1a"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.25rem",
+                  "lg": "0.5rem",
+                  "xl": "0.75rem",
+                  "full": "9999px"
+          },
+          "spacing": {
+                  "stack-md": "12px",
+                  "stack-lg": "24px",
+                  "margin-desktop": "40px",
+                  "margin-mobile": "16px",
+                  "gutter": "24px",
+                  "base": "8px",
+                  "container-max": "1280px",
+                  "stack-sm": "4px"
+          },
+          "fontFamily": {
+                  "label-sm": ["Inter"],
+                  "headline-xl-mobile": ["Plus Jakarta Sans"],
+                  "headline-lg": ["Plus Jakarta Sans"],
+                  "headline-md": ["Plus Jakarta Sans"],
+                  "body-lg": ["Inter"],
+                  "headline-xl": ["Plus Jakarta Sans"],
+                  "label-md": ["Inter"],
+                  "body-sm": ["Inter"],
+                  "body-md": ["Inter"]
+          },
+          "fontSize": {
+                  "label-sm": ["12px", {"lineHeight": "14px", "fontWeight": "500"}],
+                  "headline-xl-mobile": ["30px", {"lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                  "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                  "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                  "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                  "headline-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                  "label-md": ["14px", {"lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                  "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                  "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    body {
+      background-color: #f8f9ff;
+      color: #0b1c30;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen flex flex-col">
+<header class="bg-surface-container-lowest dark:bg-background flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop h-16 z-50 fixed top-0 border-b border-outline-variant dark:border-outline">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim cursor-pointer">menu</span>
+<h1 class="font-headline-md text-headline-md-mobile md:text-headline-md font-bold text-primary dark:text-primary-fixed-dim">CareerPath</h1>
+</div>
+
+
+</header>
+<main class="flex-grow pt-24 pb-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full">
+<section class="mb-16 grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div class="flex flex-col gap-stack-lg">
+<span class="font-label-md text-label-md text-primary uppercase tracking-wider">Mission Statement</span>
+<h2 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-on-background">Empowering Communities Through <span class="text-primary">Local Opportunity</span>.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">We believe that the shortest path to a fulfilling career shouldn't involve a long commute. CareerPath was built to bridge the gap between talented locals and the businesses that keep our neighborhoods thriving.</p>
+<div class="flex gap-4 pt-4">
+<button class="bg-primary text-on-primary px-8 py-3 rounded-xl font-label-md text-label-md hover:opacity-90 transition-all active:scale-95">Explore Jobs</button>
+<button class="border border-primary text-primary px-8 py-3 rounded-xl font-label-md text-label-md hover:bg-surface-container-low transition-all active:scale-95">Our Story</button>
+</div>
+</div>
+<div class="relative">
+<div class="w-full aspect-square rounded-3xl bg-surface-container overflow-hidden border border-outline-variant">
+<img alt="Community Illustration" class="w-full h-full object-cover" data-alt="A clean, minimalist photographic composition of a diverse group of young professionals collaborating in a bright, modern workspace filled with plants. The scene is bathed in bright morning light, creating a fresh and optimistic atmosphere. The color palette centers on vibrant greens and clean whites, reflecting the brand's identity of growth and professional clarity. High-resolution and intentionally framed to convey community momentum." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYY3DmHDSqeE0LHh_6JwY-GLCPZqHB277LvT6uy2eb9tKqRT1Z_oBaTD2YaxRgMJT89GAKGsPZtO-3UlbtRW85fy3GLn45kAN-8THEhEa3I9wOIxK-r-2QCJC1FIq8cwGBEKxm3dJOgTmiIbOTn8qp1_w1GgoWu4raAb7M2flyNgzYIJuFglc9Ce6BZ4uxGUz1eOXRmcrs4cj2gaJxpQbLjwQolDCnuyTTJDc5Yt7HF_L2TPz-p_pWuRDB6jx9r82bSZbfpI4UyLYi"/>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-lg border border-outline-variant hidden md:block">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-secondary-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-container">trending_up</span>
+</div>
+<div>
+<p class="font-headline-md text-headline-md text-primary">12k+</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Local Jobs Connected</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="mb-16 bg-surface-container-low rounded-[2rem] p-8 md:p-12 border border-outline-variant">
+<div class="max-w-3xl mx-auto text-center mb-12">
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-4">Our Story</h2>
+<div class="w-16 h-1 bg-primary mx-auto rounded-full mb-8"></div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Founded in 2024, CareerPath began as a small project in a local library. We noticed that while global job boards were saturated, local talent often struggled to find nearby opportunities that matched their specialized skills.</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Today, we are a dedicated team of designers, engineers, and community advocates working to ensure that every zip code is a hub for professional excellence.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bg-white p-8 rounded-2xl border border-outline-variant flex flex-col items-center text-center gap-stack-md">
+<div class="w-14 h-14 bg-primary-container/10 rounded-2xl flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-primary text-3xl">diversity_3</span>
+</div>
+<h3 class="font-headline-md text-headline-md-mobile text-on-surface">Hyper-Local Focus</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">We prioritize proximity, helping you find roles that improve your work-life balance and strengthen your neighborhood economy.</p>
+</div>
+<div class="bg-white p-8 rounded-2xl border border-outline-variant flex flex-col items-center text-center gap-stack-md">
+<div class="w-14 h-14 bg-primary-container/10 rounded-2xl flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-primary text-3xl">verified</span>
+</div>
+<h3 class="font-headline-md text-headline-md-mobile text-on-surface">Verified Employers</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Security and trust are our pillars. Every job posting undergoes a rigorous vetting process to protect our community.</p>
+</div>
+<div class="bg-white p-8 rounded-2xl border border-outline-variant flex flex-col items-center text-center gap-stack-md">
+<div class="w-14 h-14 bg-primary-container/10 rounded-2xl flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-primary text-3xl">psychology</span>
+</div>
+<h3 class="font-headline-md text-headline-md-mobile text-on-surface">Career Mentorship</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Beyond job listings, we offer resources and guidance to help you navigate your professional journey with confidence.</p>
+</div>
+</div>
+</section>
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-stretch">
+<div class="lg:col-span-8 bg-surface-container-highest p-8 md:p-12 rounded-[2rem] border border-outline-variant flex flex-col justify-center">
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-6">Designed for Momentum</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Zero Commute Vision</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Aiming for 15-minute workplace accessibility.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Transparent Salary</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Standardized pay scales on all verified roles.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Skill-Based Matching</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Algorithm optimized for growth potential.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Inclusion First</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Tools designed for accessibility across all backgrounds.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-4 bg-primary rounded-[2rem] p-8 md:p-12 text-on-primary flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-6xl mb-6">eco</span>
+<h3 class="font-headline-md text-headline-md mb-4">Join Our Growth</h3>
+<p class="font-body-sm text-body-sm text-on-primary/80 mb-8">Whether you're hiring or looking to be hired, start your journey with a community that cares.</p>
+<button class="bg-white text-primary px-8 py-3 rounded-xl font-label-md text-label-md w-full hover:bg-surface-container transition-all">Get Started</button>
+</div>
+</section>
+</main>
+<footer class="bg-surface-container-lowest border-t border-outline-variant mt-16 py-12 px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+<div>
+<h2 class="font-headline-md text-primary font-bold">CareerPath</h2>
+<p class="font-body-sm text-on-surface-variant mt-2">Connecting talent to local opportunity since 2024.</p>
+</div>
+<div class="flex flex-wrap gap-8">
+<div class="flex flex-col gap-2">
+<p class="font-label-md text-on-surface">Platform</p>
+<a class="font-body-sm text-on-surface-variant hover:text-primary" href="#">Browse Jobs</a>
+<a class="font-body-sm text-on-surface-variant hover:text-primary" href="#">Post a Role</a>
+</div>
+<div class="flex flex-col gap-2">
+<p class="font-label-md text-on-surface">Company</p>
+<a class="font-body-sm text-on-surface-variant hover:text-primary" href="#">Our Story</a>
+<a class="font-body-sm text-on-surface-variant hover:text-primary" href="#">Contact</a>
+</div>
+<div class="flex flex-col gap-2">
+<p class="font-label-md text-on-surface">Legal</p>
+<a class="font-body-sm text-on-surface-variant hover:text-primary" href="#">Privacy</a>
+<a class="font-body-sm text-on-surface-variant hover:text-primary" href="#">Terms</a>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto border-t border-outline-variant mt-12 pt-8 flex justify-between items-center text-on-surface-variant font-label-sm text-label-sm">
+<p>© 2024 CareerPath. All rights reserved.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-lg">language</span>
+<span>English (US)</span>
+</div>
+</div>
+</footer>
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 bg-surface-container-lowest dark:bg-background border-t border-outline-variant">
+<div class="flex flex-col items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined">search</span>
+<span class="font-label-sm text-label-sm">Search</span>
+</div>
+<div class="flex flex-col items-center justify-center text-primary font-bold bg-secondary-container/30 rounded-xl px-3 py-1">
+<span class="material-symbols-outlined">info</span>
+<span class="font-label-sm text-label-sm">About</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="font-label-sm text-label-sm">Post</span>
+</div>
+</nav>
+</body></html>
